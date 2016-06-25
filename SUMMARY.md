@@ -16,7 +16,7 @@
 
 * [工具和方法](Java/basic.md)
  - [基础工具](Java/basic.md)
-   * [Git](Java/basic.md)
+   * [Git](工具和方法/基础工具/Git.md)
    * [Android Studio](Java/basic.md)
    * [Build](Java/basic.md)
    * [ADB](Java/basic.md)
