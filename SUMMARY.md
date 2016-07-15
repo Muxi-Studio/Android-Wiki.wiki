@@ -24,7 +24,7 @@
    * [9-Patch](Java/basic.md)
  - [调试排错](Java/basic.md)
    * [IDE Debug](Java/basic.md)
-   * [Hierarchy Viewer](Java/basic.md)
+   * [Hierarchy Viewer](工具和方法/调试排错/Hierarchy_Viewer.md)
    * [DDMS](Java/basic.md)
  - [性能分析](Java/basic.md)
    * [MAT](Java/basic.md)
