@@ -1,11 +1,11 @@
 ##Java
- - [基础类库](Java/Basic-Lib/README.md)
- - [虚拟机](Java/JVM/README.md)
-     * [JVM](Java/JVM/JVM.md)
- - [高级类库](Java/Advanced-Lib/README.md)
+ - [基础类库](README)
+ - [虚拟机](README)
+     * [JVM](JVM)
+ - [高级类库](README)
 
 ##计算机基础
- - [基本数据结构](Java/basic.md)
+ - [基本数据结构](basic)
 
 ##算法
 
@@ -16,20 +16,20 @@
 ##Framework
 
 ##工具和方法
- - [基础工具](Tools-And-Skills/README.md)
-   * [Git](Tools-And-Skills/Basic-Tools/Git.md)
-   * [Android Studio](Java/basic.md)
-   * [Build](Java/basic.md)
-   * [ADB](Java/basic.md)
-   * [Emulator](Java/basic.md)
-   * [9-Patch](Tools-And-Skills/Basic-Tools/9-Patch.md)
- - [调试排错](Java/basic.md)
-   * [IDE Debug](Java/basic.md)
-   * [Hierarchy Viewer](Tools-And-Skills/Debug/Hierarchy_Viewer.md)
-   * [DDMS](Tools-And-Skills/Debug/DDMS.md)
- - [性能分析](Java/basic.md)
-   * [MAT](Java/basic.md)
-   * [TraceView](Java/basic.md)
-   * [SysTrace](Java/basic.md)
+ - [基础工具](basic)
+   * [Git](Git)
+   * [Android Studio](basic)
+   * [Build](basic)
+   * [ADB](basic)
+   * [Emulator](basic)
+   * [9-Patch](9-Patch)
+ - [调试排错](basic)
+   * [IDE Debug](basic)
+   * [Hierarchy Viewer](Hierarchy_Viewer)
+   * [DDMS](DDMS)
+ - [性能分析](basic)
+   * [MAT](basic)
+   * [TraceView](basic)
+   * [SysTrace](basic)
 
 ##自动化测试
