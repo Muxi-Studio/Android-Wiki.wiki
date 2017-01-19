@@ -1,8 +1,8 @@
 ##Java
- - [基础类库](README)
- - [虚拟机](README)
+ - [基础类库](basic)
+ - [虚拟机](basic)
      * [JVM](JVM)
- - [高级类库](README)
+ - [高级类库](basic)
 
 ##计算机基础
  - [基本数据结构](basic)
