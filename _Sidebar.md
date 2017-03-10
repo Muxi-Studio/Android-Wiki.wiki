@@ -22,7 +22,7 @@
  - [网络](basic)
  - [图片加载](basic)
  - [多线程](basic)
- - [性能优化](basic)
+ - [性能优化](性能优化)
 
 ##Framework
  - [Binder](basic)
