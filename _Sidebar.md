@@ -11,10 +11,21 @@
 
 ##设计模式
  - [设计模式](设计模式)
+ - [MVP](basic)
+ - [MVVM](basic)
+ - [flux](basic)
 
 ##App
+ - [View](basic)
+ - [触摸事件](basic)
+ - [动画](basic)
+ - [网络](basic)
+ - [图片加载](basic)
+ - [多线程](basic)
+ - [性能优化](basic)
 
 ##Framework
+ - [Binder](basic)
 
 ##工具和方法
  - [基础工具](basic)
