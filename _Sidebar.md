@@ -35,6 +35,7 @@
 ##工具和方法
  - [基础工具](basic)
    * [Git](Git)
+   * [Gradle](Gradle)
    * [Android Studio](basic)
    * [Build](basic)
    * [ADB](basic)
